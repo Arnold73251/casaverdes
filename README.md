@@ -47,4 +47,4 @@ Le formulaire envoie les demandes à nexoradigital343@gmail.com via FormSubmit (
 
 ## Photos du site
 
-Les photos par défaut sont dans `la racine du projet` (hero, jardin, cuisine, piscine, domaine, dunes). Pour en changer, remplace le fichier du même nom. Les photos de la piscine, du domaine et des dunes ne sont pas la maison elle-même.
+Les photos par défaut sont dans `la racine du projet` (hero, jardin, cuisine, piscine, domaine, dunes). Pour en changer, remplace le fichier du même nom. Les photos de la piscine, du domaine et des dunes ne sont pas la maison elle-même.          
